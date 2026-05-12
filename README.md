@@ -1,17 +1,24 @@
-# 3D PORTFOLIO
+# Sujan Khan's 3D Portfolio
 
-**[Live demo](https://mdamiruddin-3dportfolio.vercel.app)**
+Welcome to my interactive 3D web portfolio! 
+Built using **Three.js**, **WebGL**, and **Vite**, this project features interactive 3D elements, smooth animations, and a modern frontend to showcase my work as an Information Technology student.
 
-This is the modification of **[Bokoko33's Portfolio](https://bokoko33.me/)** Website Code. Please do not use this exact idea,
-but feel free to use it as a starting point/inspiration.
+## Setup Instructions
 
-![Home page screenshot](public/social/screenshot.png?raw=true "Home page screenshot")
+To run this project locally:
 
-## For Setup
-
-```
+1. Install dependencies
+```bash
 npm install
+```
+
+2. Start the development server
+```bash
 npm run dev
 ```
 
-
+## Technologies Used
+- Three.js
+- WebGL
+- HTML / CSS / JavaScript
+- Vite
